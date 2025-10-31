@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Sign Up Interactivo</title>
+
+    <!-- ✅ Enlazamos solo la hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Contenedor general -->
+    <div class="wrapper" id="formWrapper">
+
+        <!-- FORMULARIO DE LOGIN -->
+        <div class="form-container login">
+            <h2>Iniciar Sesión</h2>
+            <form id="loginForm" method="POST">
+                <input type="email" placeholder="Email" name="loginEmail" id="loginEmail" required>
+                <input type="password" placeholder="Contraseña" name="loginPassword" id="loginPassword" required>
+
+                <div class="forgot-password" tabindex="0">¿Olvidaste la Contraseña?</div>
+
+                <button class="submit-btn" type="submit">Entrar</button>
+                <p id="loginErrorMessage" class="error-message"></p>
+            </form>
+        </div>
+
+        <!-- FORMULARIO DE REGISTRO -->
+        <div class="form-container signin">
+            <h2>Regístrate</h2>
+            <form id="signupForm" method="POST">
+                <input type="text" placeholder="Nombre de Usuario" id="signupUsername" required>
+                <input type="email" placeholder="Email" id="signupEmail" required>
+                <input type="password" placeholder="Contraseña" id="signupPassword" required>
+                <input type="password" placeholder="Confirmar Contraseña" id="confirmPassword" required>
+
+                <label class="accept-terms">
+                    <input type="checkbox" id="acceptTerms" required> Acepto <strong>Términos y Condiciones</strong>
+                </label>
+
+                <button type="submit" class="submit-btn">Crear Cuenta</button>
+                <p id="signupErrorMessage" class="error-message"></p>
+            </form>
+        </div>
+
+        <!-- CONTENEDOR DE CAMBIO (TOGGLE) -->
+        <div class="toggle-container">
+            <h2 id="toggleHeading">¿Tienes una cuenta?</h2>
+            <p id="toggleText">¡Inicia Sesión para continuar!</p>
+            <button class="switch-btn" id="toggleBtn">Iniciar Sesión</button>
+        </div>
+    </div>
+
+    <!-- ✅ Cargar el JS correctamente al final -->
+    <script src="script.js"></script>
+</body>
+
+</html>
